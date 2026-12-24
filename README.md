@@ -10,3 +10,7 @@ Play it: https://lu8saal1h-stack.github.io/def-mode/
 - Teachers: tap Options, then "Teacher: open every stage", to jump to any part.
 
 The whole game is one file: `index.html`.
+
+## D E F Farm
+
+A touch game for young children with the same letters: https://lu8saal1h-stack.github.io/def-mode/farm/
